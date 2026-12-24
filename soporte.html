@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Soporte y Manifiesto — moodm.</title>
+    <title>Soporte — moodm.</title>
     <meta
       name="description"
       content="Qué es Moodm, qué finalidad tiene, para qué público está pensado, qué pretende hacer, qué NO pretende hacer y centro de soporte oficial."
@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,wght@0,400;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -24,7 +24,7 @@
           <a href="./index.html">Actualizaciones</a>
           <a href="./index.html#preguntas">Preguntas frecuentes</a>
           <a href="./index.html#comentarios">Comentarios</a>
-          <a href="./soporte.html" class="is-active">Soporte y Manifiesto</a>
+          <a href="./soporte.html" class="is-active">Soporte</a>
         </nav>
         <a
           class="nav-cta"
@@ -38,141 +38,229 @@
     </header>
 
     <main class="wrap">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="eyebrow">Identidad, propósito y ayuda oficial</div>
-        <h1>Qué es <em>moodm.</em>, por qué existe y cómo te ayudamos.</h1>
-        <p class="hero-sub">
-          Antes de pedir ayuda o instalar la aplicación, aquí explicamos con total transparencia qué es Moodm,
-          cuál es su finalidad, para quién está diseñado, qué sí pretende resolver y qué líneas no cruzará nunca —
-          seguido de nuestro centro de soporte directo.
-        </p>
-      </section>
-
-      <!-- MANIFIESTO: QUÉ ES / FINALIDAD / PÚBLICO -->
-      <section class="section-block" style="padding-top: 20px; border-top: none;" aria-label="Qué es Moodm">
-        <div class="manifesto-grid">
-          <article class="info-card">
-            <div class="eyebrow" style="margin-bottom: 14px;">01 · Definición</div>
-            <h3>¿Qué es Moodm?</h3>
-            <p>
-              <strong>Moodm</strong> es un compañero musical y archivo personal de escucha para escritorio
-              (Windows 10/11 y Linux 64 bits). Funciona junto a las aplicaciones que ya usas —Spotify, Apple Music,
-              YouTube, YouTube Music, navegador o archivos locales— para unificar tus letras sincronizadas,
-              tu historial real, tus estadísticas, tus playlists y tu Replay en un solo espacio tranquilo y editorial.
-            </p>
-          </article>
-
-          <article class="info-card">
-            <div class="eyebrow" style="margin-bottom: 14px;">02 · Finalidad</div>
-            <h3>¿Qué finalidad tiene?</h3>
-            <p>
-              Devolverle <strong>contexto y permanencia</strong> a la música que escuchas todos los días.
-              Hoy tu escucha queda repartida entre distintas plataformas y se diluye en listas efímeras;
-              Moodm transforma cada reproducción en un archivo propio, legible y vivo que te pertenece
-              y te acompaña todo el año, no solo en un resumen de diciembre.
-            </p>
-          </article>
-
-          <article class="info-card">
-            <div class="eyebrow" style="margin-bottom: 14px;">03 · Público</div>
-            <h3>¿Para qué público está hecho?</h3>
-            <ul>
-              <li>Personas que escuchan música en <strong>más de una plataforma</strong> (Spotify, Apple Music, YouTube o local) y quieren verlo todo unificado.</li>
-              <li>Quienes disfrutan seguir <strong>letras sincronizadas</strong> con buena tipografía, traducción y pronunciación.</li>
-              <li>Amantes de las <strong>estadísticas reales, el Replay y las playlists cuidadas</strong> que valoran la privacidad local.</li>
-              <li>Usuarios de Windows y Linux que prefieren una app limpia, sin ruido publicitario ni algoritmos invasivos.</li>
-            </ul>
-          </article>
+      <!-- TOP STRIP -->
+      <section class="era-strip" aria-label="Identidad y soporte">
+        <div class="era-label-row">
+          <span class="kicker">SOPORTE + MANIFIESTO</span>
+          <span class="kicker">IDENTIDAD, PROPÓSITO Y AYUDA DIRECTA</span>
+        </div>
+        <div class="era-bars" style="grid-template-columns: repeat(6, 1fr);">
+          <a class="era-bar-item" href="#identidad"><div class="era-bar-line" style="--bar-c: var(--m-terra);"></div><span>Qué es</span></a>
+          <a class="era-bar-item" href="#identidad"><div class="era-bar-line" style="--bar-c: var(--m-sage);"></div><span>Finalidad</span></a>
+          <a class="era-bar-item" href="#identidad"><div class="era-bar-line" style="--bar-c: var(--m-violet);"></div><span>Público</span></a>
+          <a class="era-bar-item" href="#principios"><div class="era-bar-line" style="--bar-c: var(--m-teal);"></div><span>Qué sí</span></a>
+          <a class="era-bar-item" href="#principios"><div class="era-bar-line" style="--bar-c: var(--m-rose);"></div><span>Qué no</span></a>
+          <a class="era-bar-item" href="#ayuda"><div class="era-bar-line" style="--bar-c: var(--m-olive);"></div><span>Soporte</span></a>
         </div>
       </section>
 
-      <!-- QUÉ PRETENDE HACER vs QUÉ NO PRETENDE HACER -->
-      <section class="section-block" aria-label="Qué pretende y qué no pretende hacer Moodm">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow" style="margin-bottom: 12px;">Principios claros</div>
-            <h2>Qué pretende hacer Moodm (y qué NO pretende hacer)</h2>
+      <!-- HERO SPLIT CON MOSAICO BAUHAUS -->
+      <section class="replay-hero">
+        <div>
+          <h1>
+            Qué es Moodm
+            <span class="line-accent">y cómo te ayudamos</span>
+          </h1>
+          <p class="hero-sub">
+            Transparencia total sobre la finalidad del proyecto, para quién está construido, qué pretende lograr,
+            qué decide no ser y soporte técnico directo para Windows y Linux.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#ayuda">Ir al centro de soporte</a>
+            <a class="btn-secondary" href="./index.html">Ver actualizaciones</a>
+          </div>
+        </div>
+
+        <div class="mosaic-grid is-3x3" aria-label="Mosaico geométrico de identidad Moodm">
+          <div class="m-tile" style="--bg-c: var(--m-terra);">
+            <div class="shape-q-br" style="--fg-c: var(--m-sand);"></div>
+          </div>
+          <div class="m-tile" style="--bg-c: var(--m-indigo);">
+            <div class="shape-shot-circle">
+              <img src="./assets/screenshots/moodm-hero.png" alt="Moodm escritorio" />
+            </div>
+          </div>
+          <div class="m-tile" style="--bg-c: var(--m-sage);">
+            <div class="shape-tri-br" style="--fg-c: var(--m-olive);"></div>
+          </div>
+
+          <div class="m-tile" style="--bg-c: var(--m-violet);">
+            <div class="shape-circle" style="--fg-c: var(--m-plum);"></div>
+          </div>
+          <div class="m-tile" style="--bg-c: var(--m-teal);">
+            <div class="shape-half-b" style="--fg-c: var(--m-sage);"></div>
+          </div>
+          <div class="m-tile" style="--bg-c: var(--m-plum);">
+            <div class="shape-shot-circle">
+              <img src="./assets/screenshots/v15-0-0-music.png" alt="Música y Álbumes" />
+            </div>
+          </div>
+
+          <div class="m-tile" style="--bg-c: var(--m-olive);">
+            <div class="shape-q-tr" style="--fg-c: var(--m-terra);"></div>
+          </div>
+          <div class="m-tile" style="--bg-c: var(--m-rose);">
+            <div class="shape-circle-sm" style="--fg-c: var(--m-sand);"></div>
+          </div>
+          <div class="m-tile" style="--bg-c: var(--m-indigo);">
+            <div class="shape-half-r" style="--fg-c: var(--m-teal);"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUÉ ES / FINALIDAD / PÚBLICO (3 columnas editoriales abiertas, sin cards) -->
+      <section id="identidad" class="section-block" style="padding-top: 20px; border-top: none;">
+        <div class="editorial-columns">
+          <div class="editorial-col">
+            <h3>
+              <span class="geo-mark" style="--mark-c: var(--m-terra);"></span>
+              Qué es Moodm
+            </h3>
             <p>
-              Definir lo que una aplicación decide no ser es tan importante como sus funciones.
+              <strong>Moodm</strong> es un compañero musical y archivo personal de escucha para escritorio (Windows 10/11 y Linux 64 bits).
+              Trabaja junto a las apps que ya usas —Spotify, Apple Music, YouTube, YouTube Music, navegador o archivos locales—
+              para reunir tus letras sincronizadas, estadísticas reales, playlists y Replay en un solo lugar.
+            </p>
+          </div>
+
+          <div class="editorial-col">
+            <h3>
+              <span class="geo-mark is-circle" style="--mark-c: var(--m-sage);"></span>
+              Qué finalidad tiene
+            </h3>
+            <p>
+              Darle <strong>contexto y memoria</strong> a tu música diaria. En vez de perder tu historial entre varias plataformas o esperar una sola vez al año a ver qué escuchaste,
+              Moodm convierte cada reproducción en un archivo propio, legible y vivo que te pertenece todo el año.
+            </p>
+          </div>
+
+          <div class="editorial-col">
+            <h3>
+              <span class="geo-mark is-tri" style="--mark-c: var(--m-violet);"></span>
+              Para qué público es
+            </h3>
+            <ul>
+              <li>Quienes escuchan música en <strong>más de una plataforma</strong> y quieren unificar todo su tiempo y playlists.</li>
+              <li>Quienes disfrutan <strong>letras sincronizadas</strong> limpias, con traducción y pronunciación.</li>
+              <li>Amantes de las <strong>estadísticas reales y el Replay</strong> que valoran la privacidad local en Windows o Linux.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUÉ SÍ PRETENDE vs QUÉ NO PRETENDE -->
+      <section id="principios" class="section-block" aria-label="Qué pretende hacer y qué no">
+        <div class="section-heading-row">
+          <div>
+            <h2 class="section-title">
+              <span class="geo-mark" style="--mark-c: var(--m-teal);"></span>
+              Qué pretende hacer y qué no
+            </h2>
+            <p class="section-desc">
+              Los límites claros definen tanto la identidad de Moodm como sus funciones.
             </p>
           </div>
         </div>
 
-        <div class="compare-grid">
-          <article class="compare-card is-yes">
-            <h3>Lo que SÍ pretende hacer</h3>
+        <div class="compare-split">
+          <div class="compare-col">
+            <h3>
+              <span class="geo-mark" style="--mark-c: var(--m-sage);"></span>
+              Lo que SÍ pretende hacer
+            </h3>
             <ul>
-              <li><strong>Unificar tu escucha real:</strong> detectar automáticamente lo que suena en tu equipo (SMTC en Windows y MPRIS2 en Linux) y medir el tiempo por aplicación.</li>
-              <li><strong>Ofrecer la mejor experiencia de Letras en escritorio:</strong> sincronización precisa palabra por palabra, fondo adaptativo liso, traducción, pronunciación y calibración Bluetooth.</li>
-              <li><strong>Construir un Replay vivo todo el año:</strong> estadísticas mensuales y anuales con mosaico geométrico y Video Replay interactivo cuando tú quieras verlo.</li>
-              <li><strong>Facilitar mover y cuidar tus playlists:</strong> elegir qué playlists y qué canciones exactas traer desde otras plataformas hacia tu colección.</li>
-              <li><strong>Priorizar el almacenamiento local:</strong> tu base de datos SQLite vive en tu equipo, con opción de usar Moodm sin cuenta o enlazarla con MESH.</li>
+              <li><strong>Unificar tu escucha real:</strong> detectar automáticamente lo que suena en tu sistema (SMTC en Windows y MPRIS2 en Linux) y medir el tiempo por app.</li>
+              <li><strong>Elevar las Letras en escritorio:</strong> sincronización precisa palabra por palabra, fondo adaptativo liso, traducción, pronunciación y calibración Bluetooth.</li>
+              <li><strong>Ofrecer un Replay vivo todo el año:</strong> mosaico geométrico único, métricas mensuales y Video Replay interactivo cuando quieras.</li>
+              <li><strong>Facilitar mover tus playlists:</strong> elegir exactamente qué playlists y qué canciones transferir entre plataformas.</li>
+              <li><strong>Guardar tu historial en tu equipo:</strong> base SQLite local-first con opción de usar Moodm sin cuenta o con acceso MESH.</li>
             </ul>
-          </article>
+          </div>
 
-          <article class="compare-card is-no">
-            <h3>Lo que NO pretende hacer</h3>
+          <div class="compare-col">
+            <h3>
+              <span class="geo-mark is-diamond" style="--mark-c: var(--m-rose);"></span>
+              Lo que NO pretende hacer
+            </h3>
             <ul>
-              <li><strong>No pretende piratear ni sustituir servicios de streaming:</strong> Moodm complementa a Spotify, Apple Music o YouTube; no distribuye catálogos protegidos por derechos de autor.</li>
-              <li><strong>No pretende ser una red social adictiva:</strong> sin feeds infinitos, sin notificaciones manipuladoras ni métricas diseñadas para competir por atención.</li>
-              <li><strong>No pretende vender ni explotar tus datos:</strong> tu historial musical es personal, no un producto publicitario.</li>
-              <li><strong>No pretende encerrarte en una nube obligatoria:</strong> nunca te obligará a pagar suscripciones para leer tu propio historial local.</li>
-              <li><strong>No pretende ser un programa pesado:</strong> el objetivo es acompañar tu música en segundo plano cuidando CPU, memoria y batería.</li>
+              <li><strong>No pretende piratear ni sustituir servicios de streaming:</strong> Moodm complementa a Spotify, Apple Music o YouTube; no distribuye música con derechos de autor.</li>
+              <li><strong>No pretende ser una red social adictiva:</strong> sin feeds infinitos, sin notificaciones manipuladoras ni competencia artificial.</li>
+              <li><strong>No pretende vender ni explotar tus datos:</strong> tu historial musical es tuyo, no un activo publicitario.</li>
+              <li><strong>No pretende encerrarte en la nube:</strong> nunca secuestra tu historial detrás de muros de pago.</li>
+              <li><strong>No pretende saturar tu equipo:</strong> busca acompañar tu música en segundo plano cuidando CPU, RAM y batería.</li>
             </ul>
-          </article>
+          </div>
         </div>
       </section>
 
       <!-- CENTRO DE SOPORTE -->
       <section id="ayuda" class="section-block" aria-label="Centro de soporte">
-        <div class="section-head">
+        <div class="section-heading-row">
           <div>
-            <div class="eyebrow" style="margin-bottom: 12px;">Soporte técnico</div>
-            <h2>Centro de soporte directo</h2>
-            <p>
-              Soluciones rápidas para los casos más frecuentes y formulario directo para abrir un reporte oficial de soporte.
+            <h2 class="section-title">
+              <span class="geo-mark is-circle" style="--mark-c: var(--m-olive);"></span>
+              Centro de soporte
+            </h2>
+            <p class="section-desc">
+              Diagnóstico rápido por tema y formulario directo para abrir un ticket oficial.
             </p>
           </div>
         </div>
 
-        <div class="manifesto-grid" style="margin-bottom: 28px;">
-          <article class="info-card">
-            <h3>1. Moodm no detecta mi música</h3>
+        <div class="editorial-columns" style="margin-bottom: 44px;">
+          <div class="editorial-col">
+            <h3>
+              <span class="geo-mark" style="--mark-c: var(--m-teal);"></span>
+              No detecta mi música
+            </h3>
             <p>
-              <strong>En Windows:</strong> verifica que tu reproductor esté reproduciendo y que <code>Moodm.Agent</code> esté activo.
-              Puedes comprobar el registro rápido en PowerShell:
+              <strong>Windows:</strong> revisa que <code>Moodm.Agent</code> esté activo y consulta el registro:
             </p>
             <div class="cmd-box">Get-Content "$env:LOCALAPPDATA\Moodm\WindowsMvp\moodm.log" -Tail 20</div>
             <p style="margin-top: 10px;">
-              <strong>En Linux:</strong> asegúrate de tener <code>playerctl</code> instalado y comprueba <code>playerctl status</code>.
+              <strong>Linux:</strong> instala <code>playerctl</code> y verifica <code>playerctl status</code>.
             </p>
-          </article>
+          </div>
 
-          <article class="info-card">
-            <h3>2. Aviso de SmartScreen o verificación SHA-256</h3>
+          <div class="editorial-col">
+            <h3>
+              <span class="geo-mark is-circle" style="--mark-c: var(--m-sand);"></span>
+              SmartScreen y SHA-256
+            </h3>
             <p>
-              Si Windows muestra <em>Windows protegió su PC</em> al abrir el instalador beta, pulsa
-              <strong>Más información → Ejecutar de todas formas</strong>. Para confirmar que el archivo no fue alterado:
+              Si Windows muestra el aviso de beta sin firma comercial, pulsa <strong>Más información → Ejecutar de todas formas</strong> y verifica el archivo:
             </p>
             <div class="cmd-box">Get-FileHash .\Moodm-v15.13.9-Windows.exe -Algorithm SHA256</div>
-          </article>
+          </div>
 
-          <article class="info-card">
-            <h3>3. Letras desfasadas o playlists externas</h3>
+          <div class="editorial-col">
+            <h3>
+              <span class="geo-mark is-tri" style="--mark-c: var(--m-violet);"></span>
+              Letras y Playlists
+            </h3>
             <p>
-              Para desfase en audífonos Bluetooth abre <strong>Letras → Sincronizar</strong> y ajusta la latencia en milisegundos.
-              Para importar playlists de Spotify, Apple Music o YouTube entra a <strong>Conexiones</strong>, inicia sesión o pega el enlace público de la playlist.
+              Con audífonos Bluetooth ajusta los milisegundos en <strong>Letras → Sincronizar</strong>.
+              Para transferir playlists de Spotify, Apple Music o YouTube entra a <strong>Conexiones</strong>, inicia sesión o pega el enlace público.
             </p>
-          </article>
+          </div>
         </div>
 
-        <!-- FORMULARIO DE SOPORTE DIRECTO -->
-        <div class="comments-card">
-          <h3 style="margin: 0 0 8px; font-size: 22px;">Abrir una solicitud de soporte</h3>
-          <p style="margin: 0 0 20px; color: var(--text-muted); font-size: 14.5px;">
-            Completa estos datos y se abrirá automáticamente un ticket estructurado en GitHub Issues para darle seguimiento directo a tu caso.
-          </p>
+        <!-- FORMULARIO DIRECTO -->
+        <div class="mosaic-split-panel">
+          <div>
+            <h3 style="margin: 0 0 10px; font-size: 21px; font-weight: 700;">Abrir ticket de soporte</h3>
+            <p class="section-desc" style="margin-bottom: 18px;">
+              Completa el formulario y se abrirá un reporte estructurado en GitHub Issues para atender tu caso directamente.
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start;">
+              <a class="btn-secondary" href="https://github.com/ulices67/moodm/issues" target="_blank" rel="noopener noreferrer">
+                Ver reportes abiertos
+              </a>
+              <a class="btn-secondary" href="./index.html#preguntas">
+                Ir a preguntas frecuentes
+              </a>
+            </div>
+          </div>
 
           <form id="supportForm">
             <div class="form-grid">
@@ -205,27 +293,10 @@
 
             <div class="field" style="margin-bottom: 16px;">
               <label for="supDesc">Describe qué ocurrió o en qué necesitas ayuda</label>
-              <textarea
-                id="supDesc"
-                placeholder="Cuéntanos qué estabas haciendo, qué esperabas que pasara y qué apareció en pantalla..."
-                required
-              ></textarea>
+              <textarea id="supDesc" placeholder="Qué estabas haciendo, qué esperabas y qué apareció en pantalla..." required></textarea>
             </div>
 
-            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-              <button type="submit" class="btn-primary">Enviar ticket de soporte en GitHub →</button>
-              <a
-                class="btn-secondary"
-                href="https://github.com/ulices67/moodm/issues"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Ver reportes abiertos
-              </a>
-              <a class="btn-secondary" href="./index.html#preguntas">
-                Revisar preguntas frecuentes
-              </a>
-            </div>
+            <button type="submit" class="btn-primary">Enviar ticket de soporte en GitHub →</button>
           </form>
         </div>
       </section>
@@ -233,15 +304,13 @@
 
     <footer>
       <div class="wrap footer-inner">
-        <div>
-          <strong style="color: var(--text);">moodm.</strong> — Manifiesto y Centro de Soporte oficial.
-        </div>
+        <div><strong style="color: var(--text);">moodm.</strong> — Manifiesto y Centro de Soporte oficial.</div>
         <div class="footer-links">
           <a href="./index.html">Actualizaciones</a>
           <a href="./index.html#preguntas">Preguntas frecuentes</a>
-          <a href="./soporte.html">Soporte y Manifiesto</a>
-          <a href="https://github.com/ulices67/moodm" target="_blank" rel="noopener noreferrer">Repositorio GitHub</a>
-          <a href="https://moodm-winui-preview-20260924.societext.workers.dev/descargar" target="_blank" rel="noopener noreferrer">Descargas oficiales</a>
+          <a href="./soporte.html">Soporte</a>
+          <a href="https://github.com/ulices67/moodm" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://moodm-winui-preview-20260924.societext.workers.dev/descargar" target="_blank" rel="noopener noreferrer">Descargas</a>
         </div>
       </div>
     </footer>
